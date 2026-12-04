@@ -35,7 +35,7 @@
     "compile-run": "^2.3.4",
     "javascript-obfuscator": "^4.1.0",
     "node-fetch": "^2.7.0",
-    "jimp": "^0.22.12",
+    "jimp": "^0.6.1",
     "human-readable": "^0.2.1",
     "pg": "^8.13.3",
     "dotenv": "^17.3.1",
