@@ -19,7 +19,7 @@
   "author": "blackie",
   "license": "MIT",
   "dependencies": {
-    "@whiskeysockets/baileys": "npm:keithbaileys",
+    "@whiskeysockets/baileys": "7.0.2",
     "@hapi/boom": "^10.0.0",
     "badadvice": "^1.0.0",
     "awesome-phonenumber": "^2.64.0",
